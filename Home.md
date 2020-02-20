@@ -21,4 +21,4 @@
 
 ## Misc
 
-* [External Links]()
+* [External Bitcoin Resources](https://github.com/janoside/bitcoin-resources/wiki/External-Bitcoin-Resources)
