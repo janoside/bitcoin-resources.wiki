@@ -16,6 +16,6 @@
 3. [Configure "Private Electrum" on macOS](https://github.com/janoside/bitcoin-resources/wiki/Configure-%22Private-Electrum%22-on-macOS)
 4. [Setup and Run ElectrumX Server](https://github.com/janoside/bitcoin-resources/wiki/Setup-and-run-ElectrumX-Server)
 5. [Setup and Run Electrum Personal Server (EPS)](https://github.com/janoside/bitcoin-resources/wiki/Setup-and-run-Electrum-Personal-Server-(EPS))
-
+6. [Bitcoin Core Server Setup](https://github.com/janoside/bitcoin-resources/wiki/Bitcoin-Core-Server-Setup)
 
 -----
