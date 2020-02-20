@@ -1,4 +1,4 @@
-# Bitcoin Environment Setup
+# Bitcoin Resources
 
 ## Prerequisites
 
@@ -18,4 +18,7 @@
 5. [Setup and Run Electrum Personal Server (EPS)](https://github.com/janoside/bitcoin-resources/wiki/Setup-and-run-Electrum-Personal-Server-(EPS))
 6. [Bitcoin Core Server Setup](https://github.com/janoside/bitcoin-resources/wiki/Bitcoin-Core-Server-Setup)
 
------
+
+## Misc
+
+* [External Links]()
