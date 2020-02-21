@@ -15,6 +15,7 @@
        git submodule update --init
        
        # install coinkite colcard protocol for python3
-       pip3 install ckcc-protocol
+       pip3 install ckcc-protocol # coldcard plugin
+       pip3 install trezor # trezor plugin
        pip3 install .
        protoc --proto_path=electrum --python_out=electrum electrum/paymentrequest.proto
