@@ -1,4 +1,4 @@
-### Run Electrum from source on macOS
+### Run Electrum from Source on macOS
 
 1. Prerequisites
 
