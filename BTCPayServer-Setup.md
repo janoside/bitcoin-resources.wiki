@@ -24,6 +24,14 @@ Running on Ubuntu
         ./build.sh
         nohup ./run.sh --port 8080 --bind 0.0.0.0 > out.log &
 
+4. Install LetsEncrypt cert:
+
+    * Copy [btcpay-nginx-config.txt](https://github.com/janoside/bitcoin-resources/blob/master/files/btcpay-nginx-config.txt) into `/etc/nginx/sites-available`
+    * Link in `/etc/nginx/sites-enabled`
+    * `service nginx restart`
+    * certbot --nginx -d btcpay.domain.com
+    * `service nginx restart`
+
 
 Optional:
 
