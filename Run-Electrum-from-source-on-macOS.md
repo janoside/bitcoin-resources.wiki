@@ -19,3 +19,11 @@
        pip3 install trezor # trezor plugin
        pip3 install .
        protoc --proto_path=electrum --python_out=electrum electrum/paymentrequest.proto
+
+3. Run
+
+       # mainnet
+       ./run_electrum --oneserver --server 192.168.1.6:50001:t
+
+       # testnet
+       ./run_electrum --testnet --oneserver --server 192.168.1.6:50101:t
