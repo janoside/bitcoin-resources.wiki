@@ -42,3 +42,15 @@
        systemctl enable electrumx.service   # start at boot
        service electrumx start
        journalctl -u electrumx -f
+
+6. Test via commandline
+
+       ### Via 50001
+       echo '{ "id": "1", "method": "blockchain.headers.subscribe"}' | nc 196.168.1.6 50001
+       
+       ### Or, for SSL connection on 50002
+       openssl s_client -connect 192.168.0.25:50002
+       
+       ### Then
+       {"id":"1", "method":"server.version"}
+       {"id":"1", "method":"blockchain.scripthash.get_history", "params":["956f9b4a458184b75680fe5737a0854208ad960923d3cfe5a1c07769a26ce5dc"]}
