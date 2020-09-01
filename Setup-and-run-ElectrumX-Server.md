@@ -3,7 +3,7 @@
 1. Install
 
        pip3 install plyvel
-       git clone https://github.com/kyuupichan/electrumx.git
+       git clone https://github.com/spesmilo/electrumx.git
        cd electrumx
        pip3 install .
        cp contrib/systemd/electrumx.service /etc/systemd/system/
