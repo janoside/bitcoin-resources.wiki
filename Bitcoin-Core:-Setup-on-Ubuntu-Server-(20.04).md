@@ -1,6 +1,5 @@
-## Bitcoin Core Server Setup
+## Bitcoin Core: Setup on Ubuntu Server (20.04)
 
-### OS: Ubuntu 20.04
 ### Bitcoin Version: 0.20.1
 
     apt update
