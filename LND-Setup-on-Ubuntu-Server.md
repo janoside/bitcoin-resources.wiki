@@ -1,5 +1,3 @@
-## LND Setup on Ubuntu Server (20.04)
-
 This assumes that you're running `LND` on the same server as `Bitcoin Core` after running the instructions: [Bitcoin Core Setup on Ubuntu Server](./Bitcoin-Core-Setup-on-Ubuntu-Server)
 
     wget https://dl.google.com/go/go1.15.linux-amd64.tar.gz
