@@ -1,5 +1,3 @@
-### Configure "Private Electrum" on macOS
-
 **Prerequisite**: Install Electrum for macOS.
 
 Now, to avoid privacy leaks associated with connecting to public Electrum servers, we create an AppleScript Application to launch Electrum.app in single-server "private mode". Launching Electrum via this AppleScript Application will configure it at launch to only connect to your ElectrumX or EPS instance.
