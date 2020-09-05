@@ -2,6 +2,7 @@
 
 1. Install
 
+       apt install python3-pip
        pip3 install plyvel
        git clone https://github.com/spesmilo/electrumx.git
        cd electrumx
