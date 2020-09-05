@@ -1,5 +1,3 @@
-# BTCPayServer Setup
-
 Running on Ubuntu
 
 1. Install .NET
