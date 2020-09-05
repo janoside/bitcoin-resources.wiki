@@ -26,11 +26,13 @@ Running on Ubuntu
 
 4. Install LetsEncrypt cert:
 
-    * Copy [btcpay-nginx-config.txt](https://github.com/janoside/bitcoin-resources/blob/master/files/btcpay-nginx-config.txt) into `/etc/nginx/sites-available`
-    * Link in `/etc/nginx/sites-enabled`
-    * `service nginx restart`
-    * certbot --nginx -d btcpay.domain.com
-    * `service nginx restart`
+       wget https://github.com/janoside/bitcoin-resources/blob/master/files/btcpay-nginx-config.txt
+       mv btcpay-nginx-config.txt /etc/nginx/sites-available/btcpay.btc21.org
+       cd /etc/nginx/sites-enabled/
+       ln -s ../sites-available/btcpay.btc21.org .
+       service nginx restart
+       certbot --nginx -d btcpay.btc21.org
+       service nginx restart
 
 
 Optional:
