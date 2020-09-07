@@ -2,7 +2,7 @@ Running on Ubuntu
 
 1. Install .NET
 
-        wget -q https://packages.microsoft.com/config/ubuntu/16.04/packages-microsoft-prod.deb
+        wget -q https://packages.microsoft.com/config/ubuntu/20.04/packages-microsoft-prod.deb
         sudo dpkg -i packages-microsoft-prod.deb
         sudo apt-get install apt-transport-https
         sudo apt-get update
@@ -13,6 +13,12 @@ Running on Ubuntu
         git clone https://github.com/dgarage/NBXplorer
         cd NBXplorer
         ./build.sh
+        vim ~/.nbxplorer/Main/settings.config
+
+        # Add RPC username password:
+        btc.rpc.user=username
+        btc.rpc.password=password
+
         nohup ./run.sh > out.log &
 
 3. Install and run BTCPayServer
@@ -20,11 +26,13 @@ Running on Ubuntu
         git clone https://github.com/btcpayserver/btcpayserver
         cd btcpayserver
         ./build.sh
-        nohup ./run.sh --port 8080 --bind 0.0.0.0 > out.log &
+
+        # By default lnd binds to 8080, so use 8081
+        nohup ./run.sh --port 8081 --bind 0.0.0.0 > out.log &
 
 4. Install LetsEncrypt cert:
 
-       wget https://github.com/janoside/bitcoin-resources/blob/master/files/btcpay-nginx-config.txt
+       wget https://raw.githubusercontent.com/janoside/bitcoin-resources/master/files/btcpay-nginx-config.txt
        mv btcpay-nginx-config.txt /etc/nginx/sites-available/btcpay.btc21.org
        cd /etc/nginx/sites-enabled/
        ln -s ../sites-available/btcpay.btc21.org .
