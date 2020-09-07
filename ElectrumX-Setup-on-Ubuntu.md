@@ -47,10 +47,10 @@
 6. Test via commandline
 
        ### Via 50001
-       echo '{ "id": "1", "method": "blockchain.headers.subscribe"}' | nc 196.168.1.6 50001
+       echo '{ "id": "1", "method": "blockchain.headers.subscribe"}' | nc 127.0.0.1 50001
        
        ### Or, for SSL connection on 50002
-       openssl s_client -connect 192.168.0.25:50002
+       openssl s_client -connect 127.0.0.1:50002
        
        ### Then
        {"id":"1", "method":"server.version"}
