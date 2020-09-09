@@ -43,6 +43,21 @@ Running on Ubuntu
 
 Optional:
 
+If you're running LND - configure a store and go to its settings and down to `Lightning Nodes`
+
+    # get admin macaroon hex
+    xxd -plain /root/.lnd/data/chain/bitcoin/mainnet/admin.macaroon | tr -d '\n'
+
+    # get cert thumbprint
+    openssl x509 -noout -fingerprint -sha256 -in /root/.lnd/tls.cert | sed -e 's/.*=//;s/://g'
+
+Then configure the lightning node with:
+
+    type=lnd-rest;server=https://127.0.0.1:8080/;macaroon=MACAROON_HEX;certthumbprint=CERT_THUMBPRINT
+
+
+Optional:
+
     vim /etc/systemd/system/nbexplorer.service
     sudo systemctl enable nbxplorer.service
     sudo service nbxplorer start
