@@ -35,6 +35,9 @@ Config contents
     bitcoind.zmqpubrawblock=tcp://0.0.0.0:28332
     bitcoind.zmqpubrawtx=tcp://0.0.0.0:28333
 
+    tor.active
+    tor.v3=true
+
 
 Startup. This will generate certs and wait for wallet setup...
 
