@@ -11,3 +11,15 @@
        make install
     
 2. [Compile Bitcoin Core](https://bitzuma.com/posts/compile-bitcoin-core-from-source-on-ubuntu/)
+
+On Ubuntu 20.04
+
+    git clone git@github.com/bitcoin/bitcoin.git
+    cd bitcoin
+    apt install autoconf libtool pkg-config libboost-all-dev libssl-dev libprotobuf-dev protobuf-compiler libevent-dev libcanberra-gtk-module
+    ./autoconf.sh
+    ./configure --disable-wallet
+    make
+
+    # or, for signet?
+    make -j5
