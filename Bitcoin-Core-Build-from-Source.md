@@ -16,9 +16,16 @@ On Ubuntu 20.04
 
     git clone git@github.com/bitcoin/bitcoin.git
     cd bitcoin
-    apt install autoconf libtool pkg-config libboost-all-dev libssl-dev libprotobuf-dev protobuf-compiler libevent-dev libcanberra-gtk-module
+    apt install build-essential autoconf libtool autotools-dev automake bsdmainutils pkg-config libboost-all-dev libssl-dev libprotobuf-dev protobuf-compiler libevent-dev libcanberra-gtk-module python3
     ./autoconf.sh
+
     ./configure --disable-wallet
+
+    # or...
+
+    # on 2020-12-09 had compile error in a test, instead used:
+    ./configure --disable-wallet --disable-tests --disable-bench --disable-man
+
     make
 
     # or, for signet?
