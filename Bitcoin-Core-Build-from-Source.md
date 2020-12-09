@@ -17,7 +17,7 @@ On Ubuntu 20.04
     git clone git@github.com:bitcoin/bitcoin.git
     cd bitcoin
     apt install build-essential autoconf libtool autotools-dev automake bsdmainutils pkg-config libboost-all-dev libssl-dev libprotobuf-dev protobuf-compiler libevent-dev libcanberra-gtk-module python3
-    ./autoconf.sh
+    ./autogen.sh
 
     ./configure --disable-wallet
 
