@@ -30,7 +30,7 @@ Install tor proxy ([source for installation instructions](https://itrendbuzz.com
     tor --version
     # Tor version 0.4.2.7.
     
-    /etc/init.d/tor start
+    service tor start
     # Tor proxy starts on 9050
 
 Not shown here but may be desired: [set tor admin password](https://www.linux.com/tutorials/beginners-guide-tor-ubuntu/)
