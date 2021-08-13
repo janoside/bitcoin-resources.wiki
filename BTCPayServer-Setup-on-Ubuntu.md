@@ -21,14 +21,31 @@ Running on Ubuntu
 
         nohup ./run.sh > out.log &
 
+3. Install and configure PostgreSQL (used by BTCPayServer)
+
+        apt install postgresql postgresql-contrib
+        sudo -u postgres psql # enter psql CLI
+        \password postgres # change password command for "postgres" user
+        createdb btcpayserver
+        \q # quit CLI
+
 3. Install and run BTCPayServer
 
         git clone https://github.com/btcpayserver/btcpayserver
         cd btcpayserver
         ./build.sh
 
-        # By default lnd binds to 8080, so use 8081
-        nohup ./run.sh --port 8081 --bind 0.0.0.0 > out.log &
+        # Start BTCPay - this will fail but create the stub config file
+        ./run.sh
+
+        vim ~/.btcpayserver/Main/settings.config
+        # edit the "bind" and "port" params as desired
+        # uncomment the postgres DB line and edit to reflect the user/password/dbname
+        # (optional) add: debuglog=/root/.btcpayserver/debug.log
+        # (optional) add: debugloglevel=debug
+
+        # start for real
+        nohup ./run.sh > out.log &
 
 4. Install LetsEncrypt cert:
 
