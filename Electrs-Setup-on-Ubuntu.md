@@ -22,3 +22,7 @@
 * Grab a config file and edit as needed
 
         wget https://raw.githubusercontent.com/janoside/bitcoin-resources/master/files/electrs.toml
+
+* Start
+
+        nohup /path/to/electrs/target/release/electrs > out.log &
